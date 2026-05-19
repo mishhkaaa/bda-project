@@ -1,0 +1,20 @@
+{
+  "name": "data-marketplace-blockchain",
+  "version": "1.0.0",
+  "description": "Hardhat project for DataMarketplace smart contract",
+  "private": true,
+  "scripts": {
+    "node": "npx hardhat node",
+    "compile": "npx hardhat compile",
+    "deploy": "npx hardhat run scripts/deploy.js --network localhost",
+    "seed": "npx hardhat run scripts/seed.js --network localhost",
+    "test": "npx hardhat test"
+  },
+  "devDependencies": {
+    "hardhat": "^2.22.0",
+    "@nomicfoundation/hardhat-ethers": "^3.0.0",
+    "@nomicfoundation/hardhat-chai-matchers": "^2.0.0",
+    "ethers": "^6.4.0",
+    "chai": "^4.2.0"
+  }
+}
